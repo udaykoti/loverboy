@@ -1,0 +1,9 @@
+
+{
+  "name": "SentinelAI - Data Exfiltration Detection",
+  "description": "An advanced AI-powered security analytics platform designed to detect insider threats and AI-driven data exfiltration attacks using real-time behavioral monitoring and Gemini-powered anomaly detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
